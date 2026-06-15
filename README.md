@@ -60,6 +60,7 @@
 - Node.js ≥ 18
 - Claude Code 已安装（`claude` 命令可用）
 - 飞书应用（需开启「机器人」能力）
+- macOS（目前仅支持 macOS，Windows PR 欢迎）
 
 ### 2. 安装
 
